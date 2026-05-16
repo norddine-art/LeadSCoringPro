@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - LeadScoringPro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page-bg">
+    <div class="auth-card">
+        <div class="brand">
+            <h1>🎯 LeadScoring<span>Pro</span></h1>
+            <p style="color: #525252; font-size: 0.875rem; margin-top: 0.5rem;">Commencez à scraper vos leads dès aujourd'hui</p>
+        </div>
+        <form id="register-form">
+            <div class="form-group">
+                <label for="email">Email professionnel</label>
+                <input type="email" id="email" placeholder="nom@entreprise.com" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Mot de passe</label>
+                <input type="password" id="password" placeholder="Minimum 8 caractères" required minlength="8">
+            </div>
+            <button type="submit" class="btn-auth">Créer mon compte</button>
+            <p id="error-message" class="error-msg"></p>
+            <p id="success-message" class="success-msg">Compte créé ! Redirection...</p>
+        </form>
+        <div class="auth-footer">
+            Déjà un compte ? <a href="login.html">Se connecter</a>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('register-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const errorEl = document.getElementById('error-message');
+            const successEl = document.getElementById('success-message');
+
+            try {
+                const API_BASE = window.location.protocol === 'file:' ? 'http://127.0.0.1:5051/api' : '/api';
+                const res = await fetch(`${API_BASE}/auth/register`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email, password })
+                });
+                const data = await res.json();
+                
+                if (res.ok) {
+                    successEl.style.display = 'block';
+                    errorEl.style.display = 'none';
+                    setTimeout(() => {
+                        window.location.href = 'login.html';
+                    }, 2000);
+                } else {
+                    errorEl.innerText = data.detail || "Erreur de création";
+                    errorEl.style.display = 'block';
+                }
+            } catch (err) {
+                errorEl.innerText = "Serveur injoignable";
+                errorEl.style.display = 'block';
+            }
+        });
+    </script>
+</body>
+</html>

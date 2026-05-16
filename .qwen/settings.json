@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "Bash(timeout *)",
+      "Bash(start *)",
+      "Bash(taskkill *)",
+      "Bash(del *)",
+      "Bash(type *)",
+      "Bash(wmic *)",
+      "Bash(findstr *)",
+      "Bash(netstat *)"
+    ]
+  },
+  "$version": 3
+}

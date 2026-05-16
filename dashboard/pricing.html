@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LeadScoringPro — Pricing</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="pricing-body">
+<h1>Simple, Transparent Pricing</h1>
+<p class="sub">Start free. Scale when you're ready.</p>
+<div class="plans">
+  <div class="plan">
+    <div class="plan-name">Free</div>
+    <div class="plan-price">$0<span>/mo</span></div>
+    <div class="plan-desc">Perfect to try it out</div>
+    <ul class="features">
+      <li>10 leads/month</li>
+      <li>HackerNews scraping</li>
+      <li>Basic scoring</li>
+      <li>Template messages</li>
+    </ul>
+    <button class="btn btn-free" onclick="signup()">Get Started Free</button>
+  </div>
+  <div class="plan popular">
+    <div class="popular-badge">MOST POPULAR</div>
+    <div class="plan-name">Pro</div>
+    <div class="plan-price">$29<span>/mo</span></div>
+    <div class="plan-desc">For serious freelancers</div>
+    <ul class="features">
+      <li>500 leads/month</li>
+      <li>HN + Reddit + PH scraping</li>
+      <li>AI-powered scoring</li>
+      <li>Claude AI messages</li>
+      <li>CSV export</li>
+      <li>Email outreach</li>
+    </ul>
+    <button class="btn btn-pro" onclick="upgrade('pro')">Start Pro — $29/mo</button>
+  </div>
+  <div class="plan">
+    <div class="plan-name">Agency</div>
+    <div class="plan-price">$99<span>/mo</span></div>
+    <div class="plan-desc">For agencies & teams</div>
+    <ul class="features">
+      <li>Unlimited leads</li>
+      <li>All sources</li>
+      <li>Priority AI messages</li>
+      <li>Webhook integrations</li>
+      <li>API access</li>
+      <li>Priority support</li>
+    </ul>
+    <button class="btn btn-agency" onclick="upgrade('agency')">Start Agency — $99/mo</button>
+  </div>
+</div>
+<script>
+const token = localStorage.getItem('lsp_token');
+function signup() { window.location.href = 'register.html'; }
+async function upgrade(plan) {
+  if (!token) { signup(); return; }
+  const r = await fetch('/api/billing/upgrade', {
+    method:'POST',
+    headers:{'Content-Type':'application/json','Authorization':'Bearer '+token},
+    body: JSON.stringify({plan})
+  });
+  const data = await r.json();
+  if (data.url) window.location.href = data.url;
+  else alert('Stripe non configuré. Ajoute STRIPE_SECRET_KEY dans .env');
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LeadScoringPro — AI-Powered Lead Intelligence</title>
+    <meta name="description" content="Turn loose data into predictable revenue. AI-powered B2B lead scoring and outreach automation.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        accent: {
+                            50: '#fef3ed',
+                            100: '#fde4d4',
+                            200: '#fbc5a8',
+                            300: '#f89e71',
+                            400: '#f47038',
+                            500: '#E8532E',
+                            600: '#d4391a',
+                            700: '#b02917',
+                            800: '#8d231b',
+                            900: '#732019',
+                        },
+                        dark: {
+                            950: '#080808',
+                            900: '#0d0d0d',
+                            800: '#141414',
+                            700: '#1c1c1c',
+                            600: '#262626',
+                            500: '#404040',
+                            400: '#525252',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-display { font-family: 'Playfair Display', serif; }
+        .accent-glow { box-shadow: 0 0 40px rgba(232, 83, 46, 0.15); }
+        .hero-glow {
+            background: radial-gradient(ellipse 60% 40% at 50% 100%, rgba(232, 83, 46, 0.12) 0%, transparent 70%);
+        }
+        .glass { background: rgba(13, 13, 13, 0.8); backdrop-filter: blur(12px); border: 1px solid rgba(38, 38, 38, 0.8); }
+        .nav-link { position: relative; }
+        .nav-link::after { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 2px; background: #E8532E; transition: width 0.3s; }
+        .nav-link:hover::after { width: 100%; }
+        section { display: none; }
+        section.active { display: block; }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-6px); }
+        }
+        .float-animation { animation: float 3s ease-in-out infinite; }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in-up { animation: fadeInUp 0.5s ease-out forwards; }
+    </style>
+</head>
+<body class="bg-dark-950 text-neutral-300">
+
+    <!-- Navigation -->
+    <nav class="border-b border-dark-700/50 bg-dark-950/80 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex items-center gap-2.5 cursor-pointer" onclick="showSection('home')">
+                    <div class="w-8 h-8 bg-accent-500 rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-sm">L</span>
+                    </div>
+                    <span class="text-lg font-bold tracking-tight text-white">LeadScoring<span class="text-accent-500">Pro</span></span>
+                </div>
+                
+                <div class="hidden md:flex items-center gap-8 text-sm font-medium text-neutral-500">
+                    <a href="javascript:void(0)" onclick="showSection('home')" class="nav-link text-accent-500 transition-colors">Home</a>
+                    <a href="javascript:void(0)" onclick="showSection('pricing')" class="nav-link hover:text-accent-400 transition-colors">Pricing</a>
+                    <span id="nav-private" class="flex items-center gap-8">
+                        <a href="javascript:void(0)" onclick="showSection('dashboard')" class="nav-link hover:text-accent-400 transition-colors">Dashboard</a>
+                        <a href="javascript:void(0)" onclick="showSection('analytics')" class="nav-link hover:text-accent-400 transition-colors">Analytics</a>
+                        <a href="javascript:void(0)" onclick="showSection('settings')" class="nav-link hover:text-accent-400 transition-colors">Settings</a>
+                    </span>
+                </div>
+
+                <div id="nav-auth" class="flex items-center gap-4">
+                    <!-- Dynamic -->
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div id="app" class="min-h-[calc(100vh-64px)] overflow-x-hidden">
+        <div class="flex items-center justify-center min-h-[50vh]">
+            <div class="animate-spin rounded-full h-12 w-12 border-t-2 border-b-2 border-accent-500"></div>
+        </div>
+    </div>
+    </div>
+
+    <!-- Modals / Notifications -->
+    <div id="modal-container" class="fixed inset-0 bg-dark-950/80 backdrop-blur-sm z-[100] hidden items-center justify-center p-4"></div>
+
+    <div id="notification" class="fixed bottom-4 right-4 translate-y-20 transition-transform duration-300 z-[110]">
+        <div class="bg-dark-800 border border-accent-500/30 text-white px-6 py-3 rounded-xl shadow-2xl flex items-center gap-3">
+            <div id="notif-icon" class="text-accent-500">✓</div>
+            <div id="notif-text">Action successful</div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

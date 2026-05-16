@@ -1,0 +1,100 @@
+INFO:     Started server process [15112]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:5051 (Press CTRL+C to quit)
+INFO:     127.0.0.1:54324 - "GET /api/billing/plans HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54325 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54327 - "GET /login.html HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54328 - "POST /api/auth/register HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54330 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54331 - "GET /api/auth/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54332 - "POST /api/onboarding/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54333 - "GET /api/onboarding/profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54334 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54335 - "GET /api/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54336 - "GET /api/analytics/real HTTP/1.1" 200 OK
+2026-04-14 20:52:50,041 [ERROR] feedback_engine: Campaign stats query error: no such column: campaign_logs.lead_id
+INFO:     127.0.0.1:54337 - "GET /api/analytics/campaigns HTTP/1.1" 200 OK
+2026-04-14 20:52:52,153 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/europe/new.json?limit=5 "HTTP/1.1 200 OK"
+2026-04-14 20:52:52,206 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/topstories.json "HTTP/1.1 200 OK"
+2026-04-14 20:52:52,356 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/startups/new.json?limit=5 "HTTP/1.1 403 Blocked"
+2026-04-14 20:52:52,390 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47768813.json "HTTP/1.1 200 OK"
+2026-04-14 20:52:52,567 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47705278.json "HTTP/1.1 200 OK"
+2026-04-14 20:52:52,876 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47765604.json "HTTP/1.1 200 OK"
+2026-04-14 20:52:53,155 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47768195.json "HTTP/1.1 200 OK"
+2026-04-14 20:52:55,777 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47768133.json "HTTP/1.1 200 OK"
+2026-04-14 20:52:56,022 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47767676.json "HTTP/1.1 200 OK"
+2026-04-14 20:52:56,195 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47770330.json "HTTP/1.1 200 OK"
+2026-04-14 20:52:56,453 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47768339.json "HTTP/1.1 200 OK"
+2026-04-14 20:52:56,865 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47768306.json "HTTP/1.1 200 OK"
+2026-04-14 20:52:57,173 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47760764.json "HTTP/1.1 200 OK"
+2026-04-14 20:52:57,560 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47758870.json "HTTP/1.1 200 OK"
+2026-04-14 20:52:57,744 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47769967.json "HTTP/1.1 200 OK"
+2026-04-14 20:52:57,969 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47768788.json "HTTP/1.1 200 OK"
+2026-04-14 20:52:58,199 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47766370.json "HTTP/1.1 200 OK"
+2026-04-14 20:52:58,398 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47707382.json "HTTP/1.1 200 OK"
+2026-04-14 20:52:59,494 [INFO] httpx: HTTP Request: POST https://text.pollinations.ai/ "HTTP/1.1 200 OK"
+2026-04-14 20:53:02,036 [INFO] httpx: HTTP Request: POST https://text.pollinations.ai/ "HTTP/1.1 200 OK"
+2026-04-14 20:53:04,678 [INFO] httpx: HTTP Request: POST https://text.pollinations.ai/ "HTTP/1.1 200 OK"
+2026-04-14 20:53:07,290 [INFO] httpx: HTTP Request: POST https://text.pollinations.ai/ "HTTP/1.1 200 OK"
+2026-04-14 20:53:09,803 [INFO] httpx: HTTP Request: POST https://text.pollinations.ai/ "HTTP/1.1 200 OK"
+2026-04-14 20:53:12,375 [INFO] httpx: HTTP Request: POST https://text.pollinations.ai/ "HTTP/1.1 200 OK"
+2026-04-14 20:53:17,686 [INFO] httpx: HTTP Request: POST https://text.pollinations.ai/ "HTTP/1.1 200 OK"
+2026-04-14 20:53:20,507 [INFO] httpx: HTTP Request: POST https://text.pollinations.ai/ "HTTP/1.1 200 OK"
+2026-04-14 20:53:23,162 [INFO] httpx: HTTP Request: POST https://text.pollinations.ai/ "HTTP/1.1 200 OK"
+2026-04-14 20:53:25,861 [INFO] httpx: HTTP Request: POST https://text.pollinations.ai/ "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:54338 - "POST /api/scrape HTTP/1.1" 200 OK
+2026-04-14 20:53:29,460 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/topstories.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:29,712 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/france/new.json?limit=5 "HTTP/1.1 200 OK"
+2026-04-14 20:53:29,772 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47768813.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:30,234 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/germany/new.json?limit=5 "HTTP/1.1 403 Blocked"
+2026-04-14 20:53:30,485 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47705278.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:30,639 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47765604.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:30,856 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47768195.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:30,997 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47768133.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:31,408 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47767676.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:31,550 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47770330.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:31,699 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47768339.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:31,858 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47768306.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:32,019 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47760764.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:32,447 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47758870.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:32,588 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47769967.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:32,732 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47768788.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:32,875 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47766370.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:33,019 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47707382.json "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:54358 - "POST /api/scrape/regional HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54362 - "POST /api/settings/smtp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54363 - "GET /api/leads HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54364 - "GET /api/leads/8965/email-preview HTTP/1.1" 200 OK
+2026-04-14 20:53:35,250 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/topstories.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:35,260 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/entrepreneur/new.json?limit=5 "HTTP/1.1 200 OK"
+2026-04-14 20:53:35,398 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47768813.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:35,664 [INFO] httpx: HTTP Request: GET https://www.reddit.com/r/france/new.json?limit=5 "HTTP/1.1 403 Blocked"
+2026-04-14 20:53:35,668 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47705278.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:35,817 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47765604.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:36,060 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47768195.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:36,236 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47768133.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:36,377 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47767676.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:36,568 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47770330.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:36,778 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47768339.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:36,961 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47768306.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:37,188 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47760764.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:37,333 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47758870.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:37,603 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47769967.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:37,760 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47768788.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:37,928 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47766370.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:38,072 [INFO] httpx: HTTP Request: GET https://hacker-news.firebaseio.com/v0/item/47707382.json "HTTP/1.1 200 OK"
+2026-04-14 20:53:39,311 [INFO] httpx: HTTP Request: POST https://text.pollinations.ai/ "HTTP/1.1 200 OK"
+2026-04-14 20:53:42,161 [INFO] httpx: HTTP Request: POST https://text.pollinations.ai/ "HTTP/1.1 200 OK"
+2026-04-14 20:53:45,007 [INFO] httpx: HTTP Request: POST https://text.pollinations.ai/ "HTTP/1.1 200 OK"
+2026-04-14 20:53:49,307 [INFO] httpx: HTTP Request: POST https://text.pollinations.ai/ "HTTP/1.1 200 OK"
+2026-04-14 20:53:57,025 [INFO] httpx: HTTP Request: POST https://text.pollinations.ai/ "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:54365 - "POST /api/autopilot/v2/run HTTP/1.1" 200 OK
+2026-04-14 20:53:58,617 [INFO] __main__: Email open tracked for lead 1
+INFO:     127.0.0.1:55801 - "GET /track/open/eyJsZWFkX2lkIjogMSwgImVtYWlsX2lkIjogMSwgInR5cGUiOiAib3BlbiJ9 HTTP/1.1" 200 OK
+2026-04-14 20:53:58,645 [INFO] __main__: Link click tracked for lead 1 -> https://example.com
+INFO:     127.0.0.1:55802 - "GET /track/click/eyJsZWFkX2lkIjogMSwgInVybCI6ICJodHRwczovL2V4YW1wbGUuY29tIiwgInR5cGUiOiAiY2xpY2sifQ HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:55803 - "GET /api/leads HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:55804 - "GET /api/leads HTTP/1.1" 401 Unauthorized
+INFO:     127.0.0.1:55805 - "POST /api/billing/upgrade HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55806 - "DELETE /api/leads/99999 HTTP/1.1" 404 Not Found

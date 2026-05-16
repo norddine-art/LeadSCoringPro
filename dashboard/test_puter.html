@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <script src="https://js.puter.com/v2/"></script>
+</head>
+<body>
+    <div id="output">Testing...</div>
+    <script>
+        window.onload = async () => {
+            try {
+                // Test 1: Full options
+                let out = "Test 1: ";
+                try {
+                    let r1 = await puter.ai.chat("say hello", { model: 'claude-3-5-sonnet' });
+                    out += "Success! " + JSON.stringify(r1) + "<br>";
+                } catch(e) {
+                    out += "FAIL: " + e.message + "<br>";
+                }
+                
+                // Test 2: No options
+                out += "Test 2: ";
+                try {
+                    let r2 = await puter.ai.chat("say hi");
+                    out += "Success! " + JSON.stringify(r2) + "<br>";
+                } catch(e) {
+                    out += "FAIL: " + e.message + "<br>";
+                }
+
+                document.getElementById('output').innerHTML = out;
+            } catch (e) {
+                document.getElementById('output').innerHTML = "Outer Error: " + e.message;
+            }
+        };
+    </script>
+</body>
+</html>

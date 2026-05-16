@@ -1,0 +1,25 @@
+[
+  {
+    "name": "Jane Director",
+    "email": "jane@example.com",
+    "job_title": "Director of Growth",
+    "company_name": "TechFlow SaaS",
+    "company_size": "250",
+    "pages_visited": ["/pricing", "/about", "/solutions"]
+  },
+  {
+    "name": "Bob CEO",
+    "email": "bob@acme.com",
+    "job_title": "CEO",
+    "company_name": "Acme Corp",
+    "company_size": "100",
+    "pages_visited": ["/pricing"]
+  },
+  {
+    "name": "Alice Reader",
+    "email": "alice@blog.com",
+    "job_title": "Student",
+    "company_name": "University",
+    "pages_visited": ["/blog/top-10-tips"]
+  }
+]

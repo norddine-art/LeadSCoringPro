@@ -1,0 +1,14 @@
+requests
+beautifulsoup4
+scikit-learn
+pandas
+rich
+jinja2
+fastapi
+uvicorn
+python-dotenv
+stripe
+bcrypt
+pyjwt
+httpx
+python-multipart

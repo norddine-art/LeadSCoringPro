@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connexion - LeadScoringPro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-page-bg">
+    <div class="auth-card">
+        <div class="brand">
+            <h1>🎯 LeadScoring<span>Pro</span></h1>
+            <p style="color: #525252; font-size: 0.875rem; margin-top: 0.5rem;">Connectez-vous pour accéder à vos leads</p>
+        </div>
+        <form id="login-form">
+            <div class="form-group">
+                <label for="email">Email professionnel</label>
+                <input type="email" id="email" placeholder="nom@entreprise.com" required>
+            </div>
+            <div class="form-group">
+                <label for="password">Mot de passe</label>
+                <input type="password" id="password" placeholder="••••••••" required>
+            </div>
+            <button type="submit" class="btn-auth">Se connecter</button>
+            <p id="error-message" class="error-msg">Identifiants incorrects.</p>
+        </form>
+        <div class="auth-footer">
+            Pas encore de compte ? <a href="register.html">S'inscrire</a>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('login-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+            const errorEl = document.getElementById('error-message');
+
+            try {
+                const API_BASE = window.location.protocol === 'file:' ? 'http://127.0.0.1:5051/api' : '/api';
+                const res = await fetch(`${API_BASE}/auth/login`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ email, password })
+                });
+                const data = await res.json();
+                
+                if (res.ok) {
+                    localStorage.setItem('lsp_token', data.access_token || data.token);
+                    window.location.href = 'index.html';
+                } else {
+                    errorEl.innerText = data.detail || "Erreur de connexion";
+                    errorEl.style.display = 'block';
+                }
+            } catch (err) {
+                errorEl.innerText = "Serveur injoignable";
+                errorEl.style.display = 'block';
+            }
+        });
+    </script>
+</body>
+</html>
